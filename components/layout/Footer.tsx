@@ -28,15 +28,6 @@ const socials: Array<{ label: string; href: string; icon: ReactNode }> = [
     ),
   },
   {
-    label: "Facebook",
-    href: siteConfig.social.facebook,
-    icon: (
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden className="h-[1.375rem] w-[1.375rem]">
-        <path d="M14.5 8.5V6.75c0-.69.1-1.08 1.12-1.08H17V3h-2.34C11.9 3 11 4.55 11 6.58V8.5H9v2.75h2V21h3.5v-9.75h2.34l.36-2.75H14.5Z" />
-      </svg>
-    ),
-  },
-  {
     label: "X",
     href: siteConfig.social.x,
     icon: (
