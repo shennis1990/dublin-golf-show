@@ -21,8 +21,8 @@ export function JsonLd() {
     },
     sameAs: [
       siteConfig.social.instagram,
+      siteConfig.social.linkedin,
       siteConfig.social.facebook,
-      siteConfig.social.x,
     ],
   };
 
@@ -49,7 +49,7 @@ export function JsonLd() {
     name: siteConfig.event.name,
     alternateName: "Ireland's Festival of Golf",
     description:
-      "Ireland's Festival of Golf. A two-day indoor golf event at RDS Simmonscourt, Dublin.",
+      `Ireland's Festival of Golf. An indoor golf event at RDS Simmonscourt, Dublin, ${siteConfig.event.dates}.`,
     image: [`${siteConfig.url}/og.jpg`],
     startDate: siteConfig.event.startDate,
     endDate: siteConfig.event.endDate,

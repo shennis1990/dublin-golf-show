@@ -10,7 +10,7 @@ const slides = [
   {
     src: "/images/stories/range.jpg",
     alt: "A short-game masterclass around a bunker with a crowd watching at the Dublin Golf Show",
-    eyebrow: "19–20 June 2027",
+    eyebrow: "Summer 2027",
     title: "Step onto the range.",
     caption: "Drive it. Chip it. Test it.",
     objectPosition: "50% 28%",
@@ -20,7 +20,7 @@ const slides = [
   {
     src: "/images/stories/pavilions.jpg",
     alt: "Visitors exploring the Irish Golf Pavilion and World of Golf Pavilion on the Dublin Golf Show floor",
-    eyebrow: "19–20 June 2027",
+    eyebrow: "Summer 2027",
     title: "Ireland & World Golf Pavilions",
     caption: "From Ireland to the world.",
     objectPosition: "50% 22%",
@@ -30,7 +30,7 @@ const slides = [
   {
     src: "/images/stories/try-v2.jpg",
     alt: "A visitor and expert inspecting a golf iron together beside a row of clubs on the show floor",
-    eyebrow: "19–20 June 2027",
+    eyebrow: "Summer 2027",
     title: "Get hands-on with new equipment",
     caption:
       "Try clubs, explore fittings and discover the latest equipment from leading golf brands.",
@@ -41,7 +41,7 @@ const slides = [
   {
     src: "/images/stories/play.jpg",
     alt: "A golfer in follow-through on a premium indoor simulator with launch monitor data at Dublin Golf Show",
-    eyebrow: "19–20 June 2027",
+    eyebrow: "Summer 2027",
     title: "Try the latest technology",
     caption:
       "Compare launch monitors, simulators and the latest technology designed to help you play better.",
@@ -52,7 +52,7 @@ const slides = [
   {
     src: "/images/stories/watch.jpg",
     alt: "Two speakers in conversation on the Dublin Golf Show main stage before a seated audience",
-    eyebrow: "19–20 June 2027",
+    eyebrow: "Summer 2027",
     title: "Live from the main stage",
     caption:
       "Conversations, demonstrations and insights from across the world of golf.",
@@ -63,7 +63,7 @@ const slides = [
   {
     src: "/images/stories/discover.jpg",
     alt: "A couple exploring the Dublin Golf Show exhibition floor among equipment, apparel and experiences",
-    eyebrow: "19–20 June 2027",
+    eyebrow: "Summer 2027",
     title: "Discover the future of golf",
     caption: "Explore equipment, travel, coaching, technology and experiences.",
     objectPosition: "50% 42%",
@@ -73,7 +73,7 @@ const slides = [
   {
     src: "/images/stories/connect.jpg",
     alt: "Three guests sharing coffee and conversation at The Fairway Club lounge during Dublin Golf Show",
-    eyebrow: "19–20 June 2027",
+    eyebrow: "Summer 2027",
     title: "The Fairway Club",
     caption: "Coffee. Conversations. Connections.",
     objectPosition: "50% 45%",

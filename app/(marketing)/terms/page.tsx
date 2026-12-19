@@ -351,7 +351,7 @@ export default function TermsPage() {
                 </h3>
                 <p className="body-copy">
                   The Competition is being run in connection with Dublin Golf Show
-                  2027, currently scheduled to take place on 19–20 June 2027 at RDS
+                  2027, currently scheduled to take place in Summer 2027 at RDS
                   Simmonscourt, Dublin.
                 </p>
                 <p className="body-copy">
@@ -540,7 +540,7 @@ export default function TermsPage() {
               <p className="font-display text-[14px] font-semibold uppercase tracking-[0.1em] text-white/50">
                 Dublin Golf Show 2027
               </p>
-              <p className="body-copy mt-4">19–20 June 2027</p>
+              <p className="body-copy mt-4">Summer 2027</p>
               <p className="body-copy">RDS Simmonscourt, Dublin</p>
               <p className="mt-4">
                 <Link href="/" className={textLinkClass}>

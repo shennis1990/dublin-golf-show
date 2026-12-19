@@ -28,11 +28,11 @@ const socials: Array<{ label: string; href: string; icon: ReactNode }> = [
     ),
   },
   {
-    label: "X",
-    href: siteConfig.social.x,
+    label: "LinkedIn",
+    href: siteConfig.social.linkedin,
     icon: (
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden className="h-[1.375rem] w-[1.375rem]">
-        <path d="M13.682 10.622 20.24 3h-1.554l-5.693 6.618L8.45 3H3.25l6.876 10.007L3.25 21h1.554l6.012-6.989L15.8 21h5.2l-7.318-10.378Zm-2.126 2.471-.697-.997L4.864 4.17h2.387l4.473 6.4.697.997 5.901 8.44h-2.387l-4.379-6.914Z" />
+        <path d="M6.54 8.5H3.76V20.2h2.78V8.5ZM5.15 3.8A1.62 1.62 0 1 0 5.16 7a1.62 1.62 0 0 0 0-3.2ZM20.24 13.4c0-3.3-1.76-4.84-4.11-4.84-1.9 0-2.75 1.05-3.22 1.78V8.5H10.14c.04.8 0 11.7 0 11.7h2.77v-6.54c0-.35.03-.7.13-1 .28-.7.93-1.42 2.01-1.42 1.42 0 1.99 1.08 1.99 2.67v6.29h2.78V13.4Z" />
       </svg>
     ),
   },
@@ -77,7 +77,7 @@ export function Footer() {
               <p className="font-display text-[14px] font-semibold uppercase tracking-[0.12em] text-white/40">
                 Social
               </p>
-              <ul className="mt-4 grid w-fit grid-cols-2 gap-3.5 sm:flex sm:grid-cols-none sm:flex-row sm:items-center sm:justify-end">
+              <ul className="mt-4 flex w-fit items-center gap-3.5 sm:justify-end">
                 {socials.map((social) => (
                   <li key={social.label}>
                     <a
