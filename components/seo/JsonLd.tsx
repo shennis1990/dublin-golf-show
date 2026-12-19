@@ -49,7 +49,7 @@ export function JsonLd() {
     name: siteConfig.event.name,
     alternateName: "Ireland's Festival of Golf",
     description:
-      `Ireland's Festival of Golf. An indoor golf event at RDS Simmonscourt, Dublin, ${siteConfig.event.dates}.`,
+      `Ireland's Festival of Golf. An indoor golf event in Dublin, ${siteConfig.event.dates}.`,
     image: [`${siteConfig.url}/og.jpg`],
     startDate: siteConfig.event.startDate,
     endDate: siteConfig.event.endDate,
@@ -62,9 +62,7 @@ export function JsonLd() {
       name: siteConfig.event.locationName,
       address: {
         "@type": "PostalAddress",
-        streetAddress: siteConfig.event.streetAddress,
         addressLocality: siteConfig.event.addressLocality,
-        postalCode: siteConfig.event.postalCode,
         addressCountry: siteConfig.event.addressCountry,
       },
     },

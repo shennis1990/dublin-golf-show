@@ -351,8 +351,7 @@ export default function TermsPage() {
                 </h3>
                 <p className="body-copy">
                   The Competition is being run in connection with Dublin Golf Show
-                  2027, currently scheduled to take place in Summer 2027 at RDS
-                  Simmonscourt, Dublin.
+                  2027, currently scheduled to take place in Dublin in Summer 2027.
                 </p>
                 <p className="body-copy">
                   If Dublin Golf Show 2027 is cancelled, postponed indefinitely, or
@@ -541,7 +540,7 @@ export default function TermsPage() {
                 Dublin Golf Show 2027
               </p>
               <p className="body-copy mt-4">Summer 2027</p>
-              <p className="body-copy">RDS Simmonscourt, Dublin</p>
+              <p className="body-copy">Dublin</p>
               <p className="mt-4">
                 <Link href="/" className={textLinkClass}>
                   www.dublingolfshow.ie

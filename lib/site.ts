@@ -3,9 +3,9 @@ export const siteConfig = {
   shortName: "DGS",
   title: "Dublin Golf Show 2027 | Ireland's Festival of Golf",
   description:
-    "Dublin Golf Show 2027 — Ireland's Festival of Golf. Experience the latest golf equipment, technology, travel, apparel and more at RDS Simmonscourt, Summer 2027.",
+    "Dublin Golf Show 2027 — Ireland's Festival of Golf. Experience the latest golf equipment, technology, travel, apparel and more in Dublin, Summer 2027.",
   ogDescription:
-    "Dublin Golf Show 2027 — Ireland's Festival of Golf. Experience the latest golf equipment, technology, travel, apparel and more at RDS Simmonscourt, Summer 2027.",
+    "Dublin Golf Show 2027 — Ireland's Festival of Golf. Experience the latest golf equipment, technology, travel, apparel and more in Dublin, Summer 2027.",
   keywords: [
     "Dublin Golf Show",
     "Golf Show Ireland",
@@ -15,7 +15,6 @@ export const siteConfig = {
     "Golf Ireland",
     "Golf Equipment",
     "Golf Travel",
-    "RDS Golf Show",
   ],
   author: "Dublin Golf Show",
   locale: "en_IE",
@@ -34,10 +33,8 @@ export const siteConfig = {
     dates: "Summer 2027",
     startDate: "2027",
     endDate: "2027",
-    locationName: "RDS Simmonscourt",
-    streetAddress: "Simmonscourt Road",
+    locationName: "Dublin",
     addressLocality: "Dublin",
-    postalCode: "D04",
     addressCountry: "IE",
   },
   social: {

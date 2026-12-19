@@ -39,7 +39,7 @@ export function Hero() {
             </p>
 
             <p className="mt-3 font-display text-[0.95rem] font-medium tracking-[0.04em] text-white/65 sm:text-[1.05rem] md:mt-3.5 md:text-[1.1rem]">
-              {siteConfig.event.dates} · RDS Simmonscourt, Dublin
+              {siteConfig.event.dates} · {siteConfig.event.locationName}
             </p>
 
             <div className="mt-4 h-px w-24 bg-gradient-to-r from-accent via-accent/70 to-transparent md:mt-5" />
